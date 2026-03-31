@@ -1,0 +1,98 @@
+/* Criando variáveis em CSS */
+:root {
+    --color-green: hsl(214, 75%, 58%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-grey-700: hsl(0, 0%, 20%);
+    --color-grey-800: hsl(0, 0%, 12%);
+    --color-grey-900: hsl(0, 0%, 8%);
+    --spacing-10: 10px;
+    --spacing-20: 20px;
+
+}   
+
+/* RESET CSS - ZERAMOS ALGUNS PADROES DO NAVEGADOR - USAR dabb!!!!! */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--color-grey-900);
+
+    
+}
+
+ol, ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-white);
+}
+
+.container {
+    background-color: var(--color-grey-800);
+    color: var(--color-white);
+    text-align: center;
+    width: 400px;
+    /* height: 100dvh; */
+    /* align-content: center; */
+    border-radius: 10px;
+    padding: var(--spacing-20); 
+    margin: 75px auto ;
+    /* margin-inline: 585px; */
+    /* margin-top: 90px;    */
+    
+}
+
+.container img {
+    border-radius: 50%;
+    border: 3px solid var(--color-white);
+    transition: .5s;
+    
+}
+
+.container:hover img {
+    border-color: var(--color-green);
+    scale: 1.1;
+    /* rotate: 360deg; */
+}
+
+.container h1 {
+    font-size: 40px;
+    font-weight: 400;
+    margin-block: 20px;
+
+}
+
+.container h2 {
+    font-size: 28px;
+    font-weight: 200;
+    color: var(--color-green);
+    margin-bottom: var(--spacing-20) ;
+
+}
+
+.container p {
+    font-weight: 200;
+    margin-bottom: 30px;
+}
+
+
+.social a {
+    margin-block: var(--spacing-10);
+    padding: var(--spacing-10);
+    background-color: var(--color-grey-700);
+    border-radius: 10px;
+    padding-bottom: var(--spacing-10);
+    display: block;
+    transition: .7s
+}
+
+.social a:hover{
+    background-color: var(--color-green);
+
+}
